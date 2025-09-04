@@ -1,27 +1,24 @@
-import java.util.Scanner;
-
 public class Main {
     public static void main(String[] args) {
 
-        Scanner sc = new Scanner(System.in);
+                byte zero = 0;
+                short one = 1;
+                int three = 3;
+                float two = 2.0f;
+                char H = 'H';
+                char W = 'W';
+                char r = 'r';
+                char d = 'd';
+                boolean truth = true;
 
-                // Input
-                System.out.print("Enter a string: ");
-                String input = sc.nextLine();
-
-                // Reverse the string using StringBuilder
-                String reversed = new StringBuilder(input).reverse().toString();
-
-                // Check if palindrome
-                if (input.equals(reversed)) {
-                    System.out.println("The input string is a palindrome");
-                } else {
-                    System.out.println("The input string is not a palindrome");
-                }
-
-                sc.close();
+                // Concatenate directly
+                System.out.println("" + H + three + one + one + zero + " " + W + zero + r + one + d + " " + two + " " + truth);
             }
         }
+
+
+
+
 
 
 
