@@ -1,34 +1,17 @@
-
-
 public class Main {
-
-
-    // Method with variable arguments
-    public static int processNumbers(int... numbers) {
-        int totalSum = 0;
-
-        for (int num : numbers) {
-
-            // compute cumulative sum from 1 to num
-            int cumulative = 0;
-            for (int i = 1; i <= num; i++) {
-                cumulative += i;
-            }
-
-            // print the result for each number
-            System.out.println(num + " = " + cumulative);
-
-            // total sum of parameters
-            totalSum += num;
-        }
-
-        return totalSum;
-    }
-
     public static void main(String[] args) {
+        String a = "Wow";
+        String b = a;
+        String c = "Hello";
+        String d = "Wow!";
 
-        // test example
-        int result = processNumbers(9, 7, 10);
-        System.out.println("Sum of all parameters = " + result);
+        boolean b1 = a == b;             // true (same reference)
+        boolean b2 = d.equals(b + "!");  // true ("Wow!" == "Wow" + "!")
+        boolean b3 = !c.equals(a);       // true because "Hello" != "Wow"
+
+        if (b1 && b2 && b3) {
+            System.out.println("Success!");
+        }
     }
 }
+
