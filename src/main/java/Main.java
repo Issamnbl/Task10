@@ -1,40 +1,27 @@
-import java.util.Scanner;
+import static java.lang.Math.*;
 
 public class Main {
 
-    // Four basic arithmetic methods
     public static int add(int a, int b) {
-        return a + b;
+        return addExact(a, b);
     }
 
     public static int subtract(int a, int b) {
-        return a - b;
+        return subtractExact(a, b);
     }
 
     public static int multiply(int a, int b) {
-        return a * b;
+        return multiplyExact(a, b);
     }
 
     public static int divide(int a, int b) {
-        return a / b;  // assumes b is not zero
+        return floorDiv(a, b);
     }
 
     public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
-
-        // User input
-        System.out.print("Enter first number: ");
-        int num1 = sc.nextInt();
-
-        System.out.print("Enter second number: ");
-        int num2 = sc.nextInt();
-
-        // Print results
-        System.out.println("Addition: " + add(num1, num2));
-        System.out.println("Subtraction: " + subtract(num1, num2));
-        System.out.println("Multiplication: " + multiply(num1, num2));
-        System.out.println("Division: " + divide(num1, num2));
-
-        sc.close();
+        System.out.println("Add: " + add(10, 5));
+        System.out.println("Subtract: " + subtract(10, 5));
+        System.out.println("Multiply: " + multiply(10, 5));
+        System.out.println("Divide: " + divide(10, 5));
     }
 }
